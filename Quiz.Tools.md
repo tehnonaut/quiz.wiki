@@ -6,6 +6,6 @@ Quiz.Tools je jednostavna web-aplikacija namenjena za kreiranje i rešavanje kvi
 
 ### Kviz?
 
-- Kviz se sastoji iz imena, opisa i pitanja
-- Odgovori na pitanja mogu da budu ili tekst odgovor (gde se ukuca odgovor) ili izborom jednog od ponuđenih odgovora (tipovi pitanja: ANSWER ili CHOICE)
+- Kviz se sastoji iz imena kviza (npr Trigonometrija), opisa kviza i pitanja
+- Pitanja mogu da budu dva različita tipa, gde se piše odgovor ili izabere jedan od ponuđenih odgovora
 
