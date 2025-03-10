@@ -1,14 +1,22 @@
 # Quiz.Tools
-Quiz.Tools je jednostavna web-aplikacija namenjena za kreiranje i rešavanje kvizova ili testova. 
+Quiz.Tools je interaktivna web-aplikacija namenjena kreiranju i rešavanju kvizova (testova). 
 
-- Registrovani korisnici mogu da kreiraju i menjaju testove, kao i da gledaju rezultate (odgovore)
-- Neregistrovani korisnici mogu da rešavaju testove tako što ukucaju svoje ime i ID (na primer broj indeksa) da bi započeli test i imaju određeno vreme da ga reše.
-- Korisnik koji je napravio test može da gleda rezultate testa
+- Registrovani korisnici mogu da kreiraju i menjaju testove, podele ih, kao i da ocenjuju rezultate (odgovore pitanja iz testa)
+- Neregistrovani korisnici (gosti) mogu da rešavaju testove tako što ukucaju svoje ime i ID (na primer broj indeksa) da bi započeli test i imaju određeno vreme da ga reše.
+- Korisnik koji je napravio test može da gleda odgovore i ocenjuje ih.
 
-### Kviz?
+### Korisnik? - User
 
-- Kviz se sastoji iz imena kviza, opisa kviza i pitanja
+Korisnik je osoba koja može da kreira kvizove
+- Korisnik ima ime, email i šifru
+
+### Kviz? - Quiz
+
+- Kviz se sastoji iz imena kviza, opisa kviza i niza pitanja
 - Pitanja mogu da budu dva različita tipa:
-1. Upiše odgovor (answer) ili
-2. Izaberite jedan od ponuđenih odgovora (choice)
+- 1. Upiše odgovor (answer) ili
+- 2. Izaberite jedan od ponuđenih odgovora (choice)
 
+#### Pitanje? - Question
+
+- Pitanje je deo testa
