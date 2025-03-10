@@ -37,7 +37,7 @@ Quiz.Tools je interaktivna web-aplikacija namenjena kreiranju i rešavanju kvizo
 
 ## Arhitekture trenutnog hostovanja
 
-- VPS sa Nginx i sve komponente na njemu
+- Trenutno hostovanje je na VPS Ubuntu Linux-u sa Nginx web proksijem i sve komponente projekta su na istom serveru
 - Svaka komponenta (backend, frontend, baza mogu biti hostovane na bilo kom mestu, skalabilne su)
 
 ![image](https://github.com/user-attachments/assets/0b5b3607-319b-4fc9-945e-cf1773ae207c)
