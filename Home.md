@@ -58,7 +58,8 @@ Korisnik je osoba koja može da kreira, menja i deli kvizove, takođe može ocen
 
 ### Pitanje - Question
 
-- Pitanje je deo kviz i sadrži tekst pitanja, tip, i vezan je za kviz
+Pitanje je deo kviza
+- Pitanje sadrži tekst pitanja, tip, i vezan je za kviz
 - Pitanja mogu da budu dva različita tipa: Upišite odgovor (answer) ili Izaberite jedan od ponuđenih odgovora (choice)
 
 ### Gost - Participant
