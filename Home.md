@@ -1,4 +1,5 @@
 # Quiz.Tools
+
 Quiz.Tools je interaktivna web-aplikacija namenjena kreiranju i rešavanju kvizova (testova). 
 
 - Web aplikacija koja korisnicima omogućava kreiranje, izmenu i deljenje kvizova, kao i pregled i ocenjivanje odgovora gostiju
@@ -34,21 +35,38 @@ Quiz.Tools je interaktivna web-aplikacija namenjena kreiranju i rešavanju kvizo
 - Frontend: TypeScript (Next.js - React)
 - Verzionisanje i CI-CD: GitHub, Github Actions
 
+## Arhitekture trenutnog hostovanja
+
+- VPS sa Nginx i sve komponente na njemu
+- Svaka komponenta (backend, frontend, baza mogu biti hostovane na bilo kom mestu, skalabilne su)
+
+![image](https://github.com/user-attachments/assets/0b5b3607-319b-4fc9-945e-cf1773ae207c)
+
 ## Osnovna Verzija Baze UML
 
 ![image](https://github.com/user-attachments/assets/b7d3e959-df2f-4ea4-bc3e-6a89f6b7e724)
 
 
-### Korisnik? - User
+### Korisnik - User
 
-Korisnik je osoba koja može da kreira kvizove
+Korisnik je osoba koja može da kreira, menja i deli kvizove, takođe može ocenjivati odgovore gostiju
 - Korisnik ima ime, email i šifru
 
-### Kviz? - Quiz
+### Kviz - Quiz
 
 - Kviz se sastoji iz imena kviza, opisa kviza i niza pitanja (questions arraz)
+
+### Pitanje - Question
+
+- Pitanje je deo kviz i sadrži tekst pitanja, tip, i vezan je za kviz
 - Pitanja mogu da budu dva različita tipa: Upišite odgovor (answer) ili Izaberite jedan od ponuđenih odgovora (choice)
 
-#### Pitanje? - Question
+### Gost - Participant
 
-- Pitanje je deo testa i sadrži tekst pitanja, tip, koliko je odgovora
+Gosti su korisnici koji popunjavaju odgovore kvizove
+- Gosti imaju svoje ime, broj (npr index) i vezani su za kviz
+
+### Odgovor gosta - Participant Answer
+
+Odgovor gosta je odgovor koji je vezan za jedno pitanje iz kviza
+- Odgovor gosta ima svoj odgovor u obliku teksta i vezan je za gosta, kviz i pitanje
